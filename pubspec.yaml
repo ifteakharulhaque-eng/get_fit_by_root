@@ -1,0 +1,38 @@
+name: get_fit_root_app
+description: A premium workout and self-defense training app
+publish_to: 'none'
+version: 1.1.0+3
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+  flutter_native_splash: ^2.3.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - logo.png
+
+flutter_launcher_icons:
+  image_path: "logo.png"
+  android: true
+  ios: false
+
+flutter_native_splash:
+  color: "#0A0E17"
+  image: "logo.png"
+  android: true
+  ios: false
+  android_12:
+    color: "#0A0E17"
+    image: "logo.png"
